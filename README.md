@@ -1,8 +1,9 @@
 # kaikei-updates
 
-Public update announcements for KaikeiApp.
+KaikeiApp の更新のお知らせと、更新用ファイルの置き場所です。
 
-Only `latest.json` is published here (version number, release date, short Japanese notes).
-No installer, no source code, no client data.
+- `latest.json` … 版・日付・メモ・更新ファイルの名前/大きさ/ハッシュ
+- Releases … パスワードで暗号化した更新ファイル（`*.enc`）だけ。パスワードなしでは中身を読めません。
 
-Apps fetch this file to show 「要アップデート」 when a newer version exists.
+ソースコードや会計データは置いていません。アプリが `latest.json` を読んで「要アップデート」を表示し、
+クリックすると更新できます（初回はアップデート用パスワードを入力します）。
